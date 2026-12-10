@@ -18,7 +18,7 @@ I build LLM-agent features and web apps with TypeScript and Python. During my in
 | Project | What it is | Stack | Links |
 |---|---|---|---|
 | **EZLAW** | Thai law learning and membership platform with Stripe subscriptions and a Word-to-MySQL parsing pipeline | <FRONTEND_STACK>, <BACKEND_STACK>, MySQL, Stripe | [Frontend](<https://github.com/thunwaaa/ezlaw>) · [Backend](<https://github.com/thunwaaa/ezlawbackendFinal>) |
-| **Football News NLP RAG** | RAG question answering over scraped football news | Python, ChromaDB, Qwen, Gradio, BeautifulSoup | [Repo](<[REPO_UR](https://github.com/Dadadun007/Homework_NLP/tree/mini_project_poom)L>) |
+| **Football News NLP RAG** | RAG question answering over scraped football news | Python, ChromaDB, Qwen, Gradio, BeautifulSoup | [Repo](<https://github.com/Dadadun007/Homework_NLP/tree/mini_project_poom>) |
 | **Data Structure and Algorithms Playground** | <ONE_LINE_DESCRIPTION> | <STACK> | [Frontend](<https://github.com/SukumJS/AlgoPlayground>) · [Backend](<[https://github.com/thunwaaa/ezlawbackendFinal](https://github.com/SukumJS/AlgoPlayground-be>) |
 
 > Internship work at KBTG is in private repositories and not listed here. Happy to walk through it in an interview.
