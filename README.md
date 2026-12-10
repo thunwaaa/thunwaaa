@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="mailto:sittan.knt@gmail.com">Email</a> ·
-  <a href="<www.linkedin.com/in/sittan-kunanit-9048a1390>">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/sittan-kunanit-9048a1390">LinkedIn</a>
 </p>
 
 ## About
@@ -17,16 +17,16 @@ I build LLM-agent features and web apps with TypeScript and Python. During my in
 
 | Project | What it is | Stack | Links |
 |---|---|---|---|
-| **EZLAW** | Thai law learning and membership platform with Stripe subscriptions and a Word-to-MySQL parsing pipeline | <FRONTEND_STACK>, <BACKEND_STACK>, MySQL, Stripe | [Frontend](<https://github.com/thunwaaa/ezlaw>) · [Backend](<https://github.com/thunwaaa/ezlawbackendFinal>) |
-| **Football News NLP RAG** | RAG question answering over scraped football news | Python, ChromaDB, Qwen, Gradio, BeautifulSoup | [Repo](<https://github.com/Dadadun007/Homework_NLP/tree/mini_project_poom>) |
-| **Data Structure and Algorithms Playground** | <ONE_LINE_DESCRIPTION> | <STACK> | [Frontend](<https://github.com/SukumJS/AlgoPlayground>) · [Backend](<[https://github.com/thunwaaa/ezlawbackendFinal](https://github.com/SukumJS/AlgoPlayground-be>) |
+| **EZLAW** | Thai law learning and membership platform with Stripe subscriptions and a Word-to-MySQL parsing pipeline | Next.js, React, Tailwind CSS, shadcn/ui · Spring Boot 3 (Java 17), MySQL, MongoDB, Stripe | [Frontend](https://github.com/thunwaaa/ezlaw) · [Backend](https://github.com/thunwaaa/ezlawbackendFinal) |
+| **Football News NLP RAG** | RAG question answering over scraped football news | Python, ChromaDB, Qwen, Gradio, BeautifulSoup | [Repo](https://github.com/Dadadun007/Homework_NLP/tree/mini_project_poom) |
+| **Data Structure and Algorithms Playground** | Web app that visualizes data structures and algorithms with interactive, step-by-step simulations | Next.js 16, TypeScript, @xyflow/react, @dnd-kit · Go (Gin), Firebase (Auth, Firestore), Amazon S3 | [Frontend](https://github.com/SukumJS/AlgoPlayground) · [Backend](https://github.com/SukumJS/AlgoPlayground-be) |
 
 > Internship work at KBTG is in private repositories and not listed here. Happy to walk through it in an interview.
 
 ## Skills
 
-**Languages:** Python, TypeScript, JavaScript, SQL
-**Web:** React, Next.js, Tailwind CSS, Node.js (Express), Flask
-**Data and AI:** LangChain, LangGraph, RAG (ChromaDB), Pandas, NumPy, XGBoost, Grafana
-**Databases:** PostgreSQL, MariaDB, MySQL, MongoDB
-**Tools:** Git, GitLab, GitHub Copilot, Jira, Figma
+- **Languages:** Python, TypeScript, JavaScript, Go, SQL
+- **Web:** React, Next.js, Tailwind CSS, Node.js (Express), Flask
+- **Data and AI:** LangChain, LangGraph, RAG (ChromaDB), Pandas, NumPy, XGBoost, Grafana
+- **Databases:** PostgreSQL, MariaDB, MySQL, MongoDB, Firebase
+- **Tools:** Git, GitLab, GitHub Copilot, Jira, Figma
